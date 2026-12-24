@@ -19,6 +19,8 @@ A client-side Next.js application for batch center-cropping images to 16:9, enco
 ## Run locally
 
 ```bash
+git clone https://github.com/thedirtyastro/crop-studio-next.git
+cd crop-studio-next
 npm install
 npm run dev
 ```
@@ -31,6 +33,8 @@ To create a production build:
 npm run build
 npm start
 ```
+
+**Known issue:** `npm run build` currently stops on type errors in `src/app/page.tsx`, where `width` and `height` need the type `number`. `npm run dev` still works.
 
 ## How the timer and progress work
 - The elapsed timer measures time since batch start.
